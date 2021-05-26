@@ -16,7 +16,7 @@ https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.mundodeportivo.com%2Fr%2F
 
 El inicio del tercer modo es igual al del primero de elegir el nombre y el número de los bots, pero a la hora de los enfrentamientos eliges tú que bots luchan, el programa te pedirá los nombres de los que se enfrentan. A medida que avanzan los enfrentamientos el programa pone que bots quedan y quien mata a quien hasta que solo queda uno y pone el número total de bajas de dicho bot.
 
-_IMAGEN_
+![](https://github.com/aigora/twIE_2021-war-simulator/blob/master/Fotos%20War%20simulator/Modo3%20(2).png)
 
 Por el último, en el cuarto modo eliges el número de bots y el nombre de tu bot, el PC elegirá el nombre del resto de bots. Los enfrentamientos serán elegidos por ti de dos en dos como en el tercer modo hasta que solo queda uno.
 
