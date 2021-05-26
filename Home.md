@@ -24,4 +24,4 @@ _IMAGEN_
 
 Si no has finalizado los otros modos eliges el quinto que te permite terminar el modo anterior donde lo dejaste
 
-_IMAGEN_
+![](https://github.com/aigora/twIE_2021-war-simulator/blob/master/Fotos%20War%20simulator/Modo5%20(2).png)
