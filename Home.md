@@ -20,7 +20,7 @@ El inicio del tercer modo es igual al del primero de elegir el nombre y el núme
 
 Por el último, en el cuarto modo eliges el número de bots y el nombre de tu bot, el PC elegirá el nombre del resto de bots. Los enfrentamientos serán elegidos por ti de dos en dos como en el tercer modo hasta que solo queda uno.
 
-_IMAGEN_
+![](https://github.com/aigora/twIE_2021-war-simulator/blob/master/Fotos%20War%20simulator/Modo4%20(2).png)
 
 Si no has finalizado los otros modos eliges el quinto que te permite terminar el modo anterior donde lo dejaste
 
