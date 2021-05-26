@@ -8,7 +8,7 @@ Este juego trata simular un "Battle Royale", es un innovador modo de juego que e
 
 En el primer modo tras haber elegido a los bots, eliges los nombre de los distintos bots y el programa de manera aleatoria les enfrenta y pone los enfrentamientos, los bots restantes y las bajas, y finaliza con el recuento total de las bajas del ganador.
 
-https://raw.githubusercontent.com/aigora/twIE_2021-war-simulator/master/Fotos%20War%20simulator/Modo1%20(2).png
+![](https://github.com/aigora/twIE_2021-war-simulator/blob/master/Fotos%20War%20simulator/Modo1%20(2).png)
 
 En el segundo modo, después de haber elegido el número de bots, eliges el nombre de tu bot y lucha de manera aleatoria contra los otros bots que tienen un nombre elegido por el PC. El programa pone los enfrentamientos, bots vivos, bajas y todo el final del modo 1.
 
