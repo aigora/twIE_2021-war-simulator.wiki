@@ -2,6 +2,8 @@
 
 ## **Diagrama de flujo**
 
+![](https://github.com/aigora/twIE_2021-war-simulator/blob/master/diagrama%20de%20flujo.png)
+
 ## **Ficheros**
 
 Usamos el fichero fnombres_auto.txt para generar los nombres para los modos automático simple y automático complex. Los otros tres ficheros son actualizables, es decir, que se actualizan con el reinicio del programa. Estos ficheros son fopcion.txt que sirve para almacenar la opción previa elegida, también fbots_vivos.txt almacena el nombre de los bots restantes, y fbajas_bots.txt se rellena con las bajas de cada bot y sigue el mismo orden que el fichero fbots_vivos.txt.
