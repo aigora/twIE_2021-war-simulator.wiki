@@ -6,9 +6,12 @@
 
 ## **Ficheros**
 
-Usamos el fichero fnombres_auto.txt para generar los nombres para los modos automático simple y automático complex. Los otros tres ficheros son actualizables, es decir, que se actualizan con el reinicio del programa. Estos ficheros son fopcion.txt que sirve para almacenar la opción previa elegida, también fbots_vivos.txt almacena el nombre de los bots restantes, y fbajas_bots.txt se rellena con las bajas de cada bot y sigue el mismo orden que el fichero fbots_vivos.txt.
+Usamos el fichero fnombres_auto.txt para generar los nombres para los modos automático simple y automático complex.
 
-![](https://github.com/aigora/twIE_2021-war-simulator/blob/master/Fotos%20War%20simulator/fnombresautofoto%20(2).png)  ![](https://github.com/aigora/twIE_2021-war-simulator/blob/master/Fotos%20War%20simulator/fbotsvivosfoto%20(2).png)  ![](https://github.com/aigora/twIE_2021-war-simulator/blob/master/Fotos%20War%20simulator/fbajasbotsfoto%20(2).png)
+
+Los otros tres ficheros son actualizables, es decir, que se actualizan con el reinicio del programa. Estos ficheros son fopcion.txt que sirve para almacenar la opción previa elegida, también fbots_vivos.txt almacena el nombre de los bots restantes, y fbajas_bots.txt se rellena con las bajas de cada bot y sigue el mismo orden que el fichero fbots_vivos.txt.
+
+  ![](https://github.com/aigora/twIE_2021-war-simulator/blob/master/Fotos%20War%20simulator/fbotsvivosfoto%20(2).png)  ![](https://github.com/aigora/twIE_2021-war-simulator/blob/master/Fotos%20War%20simulator/fbajasbotsfoto%20(2).png)
 
 ## **Modo de uso**
 Este juego trata simular un "Battle Royale", es un innovador modo de juego que están usando las principales empresas de videojuegos, que trata de simular un modo de supervivencia de último jugador en pie. Nuestro juego consta de cuatro modos diferentes y un quinto en el que continuas el modo anterior si no lo has finalizado. En todos los modos tú eliges el número de bots y tienen todos la misma finalidad, último jugador en pie. Estos modos son:
